@@ -5,22 +5,25 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Claude Trabalhando por Você: a Escada da Delegação em 7 dias</title>
 <meta name="description" content="Pare de conversar com o Claude. Comece a delegar para ele. Guia em PDF de 86 páginas, cerca de 30 minutos por dia, para usar o Claude no trabalho e receber arquivos prontos. R$ 27, pagamento único.">
-<meta name="theme-color" content="#F3E6D8">
+<meta name="theme-color" content="#221B17">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:title" content="Claude Trabalhando por Você: a Escada da Delegação em 7 dias">
 <meta property="og:description" content="Do primeiro pedido ao Claude entregando trabalho pronto. 7 dias, cerca de 30 minutos por dia, sem programar.">
 <meta property="og:image" content="https://claude-7-dias-jte6.vercel.app/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:url" content="https://claude-7-dias-jte6.vercel.app/">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://claude-7-dias-jte6.vercel.app/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="image" href="assets/hero-mockup-sm.webp" media="(max-width: 899px)" fetchpriority="high">
-<link rel="preload" as="image" href="assets/capa-vertical.webp" media="(min-width: 900px)" fetchpriority="high">
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/v2-bundle-720.webp" media="(max-width: 899px)" fetchpriority="high">
+<link rel="preload" as="image" href="assets/v2-bundle-1100.webp" media="(min-width: 900px)" fetchpriority="high">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
 <!-- Meta Pixel Code -->
 <script>
@@ -49,12 +52,12 @@ fbq('track', 'ViewContent', {
 <style>
 :root{
   --ink:#1E1915; --ink-2:#3A322C; --muted:#5E544B;
-  --cream:#FBF6F0; --sand:#F3E6D8; --sand-2:#EAD7C4; --line:#E4D3C2;
-  --terra:#B4512C; --terra-2:#D2744C; --terra-soft:#F6DFD0;
-  --dark:#221B17; --dark-2:#2E2520;
-  --green:#11873B; --green-h:#0B7230; --green-soft:#E3F4E8;
-  --radius:18px; --shadow:0 18px 40px -18px rgba(60,30,10,.35);
-  --max:1120px;
+  --cream:#FBF6F0; --sand:#F3E6D8; --sand-2:#EAD7C4; --line:#E6D5C4;
+  --terra:#B4512C; --terra-2:#D2744C; --terra-3:#E89268; --terra-soft:#F7E2D4;
+  --dark:#221B17; --dark-2:#2E2520; --dark-3:#3A2F28;
+  --green:#12893C; --green-2:#19A84B; --green-h:#0B7230; --green-soft:#E3F4E8;
+  --radius:20px; --shadow:0 24px 48px -24px rgba(80,35,10,.45);
+  --max:1160px;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
@@ -62,181 +65,284 @@ body{font-family:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Roboto,A
 img{max-width:100%;display:block;height:auto}
 a{color:inherit}
 .wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 20px}
-.narrow{max-width:760px}
-section{padding:64px 0}
-h1,h2,h3{line-height:1.15;letter-spacing:-.02em;font-weight:800}
-h2{font-size:clamp(28px,6.4vw,44px);margin-bottom:18px}
+.narrow{max-width:780px}
+section{padding:68px 0;position:relative}
+h1,h2,h3{line-height:1.12;letter-spacing:-.025em;font-weight:800}
+h2{font-size:clamp(28px,7vw,46px);margin-bottom:16px}
 h3{font-size:20px}
 p+p{margin-top:14px}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--terra)}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--terra);background:var(--terra-soft);padding:6px 12px;border-radius:999px;margin-bottom:14px}
+.eyebrow.on-dark{background:rgba(255,180,138,.14);color:#FFB48A}
 .hl{color:var(--terra)}
 .center{text-align:center}
-.lead{font-size:clamp(18px,4.4vw,21px);color:var(--ink-2)}
+.mx{margin-left:auto;margin-right:auto}
+.lead{font-size:clamp(17px,4.4vw,20px);color:var(--ink-2);line-height:1.55}
+.sec-head{max-width:760px}
+.sec-head.center{margin:0 auto}
 
 /* top bar */
-.topbar{background:var(--dark);color:#F6E9DC;font-size:13px;font-weight:500;text-align:center;padding:8px 14px;line-height:1.35}
-.topbar b{color:#FFC9A8;font-weight:700}
+.topbar{background:var(--dark);color:#F6E9DC;font-size:13px;font-weight:600;text-align:center;padding:9px 14px;line-height:1.35;letter-spacing:.01em}
+.topbar b{color:#FFC9A8;font-weight:800}
+.topbar .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#3DDC7A;margin-right:7px;vertical-align:1px;box-shadow:0 0 0 3px rgba(61,220,122,.18)}
 
 /* buttons */
-.cta{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:100%;max-width:460px;min-height:64px;padding:14px 22px;border-radius:14px;background:var(--green);color:#fff;text-decoration:none;font-weight:800;font-size:18px;line-height:1.2;text-align:center;letter-spacing:.01em;box-shadow:0 10px 24px -10px rgba(17,135,59,.75),inset 0 -3px 0 rgba(0,0,0,.18);transition:transform .15s ease,background .15s ease;cursor:pointer;border:0}
-.cta:hover{background:var(--green-h);transform:translateY(-1px)}
+.cta{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;width:100%;max-width:480px;min-height:66px;padding:15px 22px;border-radius:16px;background:linear-gradient(180deg,var(--green-2),var(--green));color:#fff;text-decoration:none;font-weight:800;font-size:18px;line-height:1.2;text-align:center;letter-spacing:.01em;box-shadow:0 14px 28px -12px rgba(18,137,60,.8),inset 0 -4px 0 rgba(0,0,0,.18),inset 0 1px 0 rgba(255,255,255,.25);transition:transform .15s ease,filter .15s ease;cursor:pointer;border:0;overflow:hidden}
+.cta:hover{filter:brightness(1.05);transform:translateY(-2px)}
 .cta:active{transform:translateY(1px)}
 .cta small{font-size:13px;font-weight:600;opacity:.95;letter-spacing:0}
-.cta-row{display:flex;flex-direction:column;align-items:center;gap:10px;margin-top:28px}
-.trust{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 14px;font-size:13.5px;color:var(--muted);font-weight:500}
-.trust span{display:inline-flex;align-items:center;gap:5px}
-.trust svg{width:15px;height:15px;flex:none;color:var(--green)}
+.cta .arr{display:inline-block;margin-left:6px;transition:transform .2s}
+.cta:hover .arr{transform:translateX(3px)}
+.cta.pulse::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.28),transparent);transform:skewX(-20deg);animation:shine 3.6s ease-in-out infinite}
+@keyframes shine{0%,60%{left:-60%}100%{left:130%}}
+.cta-row{display:flex;flex-direction:column;align-items:center;gap:12px;margin-top:30px}
+.trust{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 16px;font-size:13.5px;color:var(--muted);font-weight:600}
+.trust span{display:inline-flex;align-items:center;gap:6px}
+.trust svg{width:16px;height:16px;flex:none;color:var(--green)}
+.on-dark .trust,.trust.on-dark{color:#DCCBBC}
+.on-dark .trust svg,.trust.on-dark svg{color:#6EE29A}
 
 /* hero */
-.hero{background:radial-gradient(120% 80% at 80% 0%,#F7E3D2 0%,var(--sand) 55%,#F1E0CF 100%);padding:16px 0 36px}
-.hero-grid{display:grid;column-gap:14px;row-gap:14px;align-items:center;grid-template-columns:1fr 138px;grid-template-areas:'text text' 'sub media' 'cta cta'}
-.hero-text{grid-area:text}.hero-media{grid-area:media}.hero-cta{grid-area:cta}.hero-sub{grid-area:sub}
-.hero h1{font-size:clamp(30px,8.1vw,58px);margin-top:10px}
-.hero h1 .hl{display:inline}
-.hero .sub{font-size:clamp(15.5px,4vw,21px);line-height:1.5;color:var(--ink-2)}
-.hero-media{display:flex;justify-content:center}
-.hero-media img{width:138px;border-radius:10px;box-shadow:0 12px 24px -12px rgba(60,30,10,.45)}
+.hero{position:relative;background:#F4E5D6 url(assets/v2-hero-bg-sm.webp) right top/cover no-repeat;padding:22px 0 40px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(251,246,240,.92) 0%,rgba(251,246,240,.55) 45%,rgba(244,229,214,.2) 100%);pointer-events:none}
+.hero .wrap{position:relative}
+.hero-grid{display:grid;gap:14px;align-items:center}
+.pills{display:flex;flex-wrap:wrap;gap:7px}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;padding:6px 11px;border-radius:999px;background:rgba(255,255,255,.75);border:1px solid var(--sand-2);color:var(--ink-2);backdrop-filter:blur(4px)}
+.pill svg{width:14px;height:14px;color:var(--terra)}
+.hero h1{font-size:clamp(31px,8.4vw,60px);margin-top:12px}
+.hero h1 .hl{background:linear-gradient(90deg,var(--terra),var(--terra-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .sub{font-size:clamp(16px,4.2vw,20.5px);line-height:1.5;color:var(--ink-2);margin-top:12px}
+.hero .sub b{color:var(--ink)}
+.hero-media{position:relative;margin:0 -8px}
+.hero-media::before{content:"";position:absolute;left:8%;right:8%;top:10%;bottom:6%;background:radial-gradient(closest-side,rgba(255,250,244,.85),rgba(255,250,244,0));z-index:0}
+.hero-media picture,.hero-media img{position:relative;z-index:1}
+.hero-badge{z-index:2}
+.hero-media img{width:100%;filter:drop-shadow(0 30px 40px rgba(90,40,12,.25))}
+.hero-badge{position:absolute;right:4px;top:2%;background:var(--dark);color:#fff;border-radius:50%;width:84px;height:84px;display:grid;place-items:center;text-align:center;font-weight:800;line-height:1.05;font-size:12px;box-shadow:0 12px 24px -10px rgba(0,0,0,.5);transform:rotate(8deg);border:3px solid #FBF6F0}
+.hero-badge b{display:block;font-size:22px;color:#FFB48A}
 .hero .cta-row{margin-top:4px}
-.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
-.pill{font-size:12.5px;font-weight:700;padding:5px 10px;border-radius:999px;background:#fff8;border:1px solid var(--sand-2);color:var(--ink-2)}
+.mini-specs{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:16px}
+.mini-specs div{background:rgba(255,255,255,.7);border:1px solid var(--sand-2);border-radius:12px;padding:8px 4px;text-align:center;line-height:1.15}
+.mini-specs b{display:block;font-size:18px;color:var(--terra)}
+.mini-specs span{font-size:11.5px;color:var(--muted);font-weight:600}
 
-/* spec strip */
-.specs{background:var(--cream);border-bottom:1px solid var(--line);padding:22px 0}
-.spec-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
-.spec{display:flex;align-items:center;gap:12px}
-.spec .ic{width:42px;height:42px;border-radius:12px;background:var(--terra-soft);color:var(--terra);display:grid;place-items:center;flex:none}
-.spec .ic svg{width:22px;height:22px}
-.spec b{display:block;font-size:19px;line-height:1.1}
-.spec span{font-size:13.5px;color:var(--muted);line-height:1.25;display:block}
+/* strip marquee */
+.strip{background:var(--terra);color:#FFF4EC;overflow:hidden;white-space:nowrap;padding:12px 0;font-weight:800;font-size:14px;letter-spacing:.06em;text-transform:uppercase}
+.strip .marq{display:inline-flex;gap:28px;animation:marq 32s linear infinite;padding-left:28px}
+.strip span{display:inline-flex;align-items:center;gap:28px}
+.strip i{display:inline-block;width:8px;height:8px;border-radius:2px;background:#FFD2B6;transform:rotate(45deg)}
+@keyframes marq{to{transform:translateX(-50%)}}
 
 /* pain */
-.pain-list{list-style:none;display:grid;gap:12px;margin-top:26px}
-.pain-list li{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;font-size:16.5px;line-height:1.45}
-.pain-list svg{width:22px;height:22px;flex:none;color:var(--terra);margin-top:1px}
-.callout{margin-top:26px;font-size:19px;font-weight:700;line-height:1.4}
+.pain{background:var(--cream)}
+.pain-grid{display:grid;gap:26px;align-items:center;margin-top:8px}
+.pain-img{border-radius:24px;overflow:hidden;box-shadow:var(--shadow);position:relative}
+.pain-img .tag{position:absolute;left:14px;top:14px;background:rgba(34,27,23,.86);color:#fff;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:6px 10px;border-radius:8px}
+.pain-list{list-style:none;display:grid;gap:10px}
+.pain-list li{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:16px;padding:15px 16px;font-size:16px;line-height:1.45;box-shadow:0 6px 16px -12px rgba(80,35,10,.35)}
+.pain-list .pi{width:38px;height:38px;border-radius:11px;background:#FCE9E1;color:#C2411C;display:grid;place-items:center;flex:none}
+.pain-list .pi svg{width:20px;height:20px}
+.callout{margin-top:22px;font-size:19px;font-weight:800;line-height:1.4;background:var(--dark);color:#fff;border-radius:18px;padding:18px 20px;display:flex;gap:14px;align-items:center}
+.callout img{width:56px;height:56px;flex:none}
+.callout .hl{color:#FFB48A}
 
-/* shift */
-.shift{background:var(--sand)}
-.versus{display:grid;gap:14px;margin-top:28px}
-.vcard{border-radius:var(--radius);padding:22px;border:1px solid var(--line);background:#fff}
-.vcard.good{background:var(--dark);color:#F7ECE2;border-color:var(--dark)}
-.vcard .tag{font-size:12.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;margin-bottom:8px;color:var(--muted)}
-.vcard.good .tag{color:#FFB98F}
-.vcard p{font-size:17px}
-.big-quote{margin-top:28px;font-size:clamp(21px,5vw,28px);font-weight:800;line-height:1.3;letter-spacing:-.01em}
+/* shift / before-after */
+.shift{background:linear-gradient(180deg,var(--sand) 0%,#F7ECE0 100%)}
+.ba{display:grid;gap:16px;margin-top:30px}
+.ba-card{border-radius:24px;overflow:hidden;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow);position:relative}
+.ba-card img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.ba-card .cap{padding:18px 20px 20px}
+.ba-card .lab{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:5px 10px;border-radius:8px;margin-bottom:8px}
+.ba-card.bad .lab{background:#FCE9E1;color:#B3401C}
+.ba-card.good{border:2px solid var(--green)}
+.ba-card.good .lab{background:var(--green-soft);color:#0B6B2E}
+.ba-card p{font-size:16.5px;color:var(--ink-2)}
+.ba-card ul{list-style:none;margin-top:10px;display:grid;gap:6px}
+.ba-card li{display:flex;gap:8px;font-size:15px;line-height:1.4;color:var(--ink-2)}
+.ba-card li svg{width:18px;height:18px;flex:none;margin-top:2px}
+.ba-card.bad li svg{color:#C2411C}
+.ba-card.good li svg{color:var(--green)}
+.vs{display:none}
+.big-quote{margin-top:30px;font-size:clamp(21px,5.2vw,30px);font-weight:800;line-height:1.3;letter-spacing:-.015em;text-align:center}
+
+/* delivers */
+.deliver-grid{display:grid;gap:26px;align-items:center}
+.deliver-img{position:relative}
+.deliver-img img{border-radius:28px;box-shadow:var(--shadow)}
+.float-chip{position:absolute;background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px 12px;font-size:13px;font-weight:800;display:flex;align-items:center;gap:8px;box-shadow:0 12px 24px -14px rgba(80,35,10,.6)}
+.float-chip i{width:22px;height:22px;border-radius:6px;display:grid;place-items:center;color:#fff;font-style:normal;font-size:12px;font-weight:800}
+.fc1{left:-6px;top:12%}.fc2{right:-6px;top:38%}.fc3{left:8%;bottom:-14px}
+.deliver-list{list-style:none;display:grid;gap:12px;margin-top:22px}
+.deliver-list li{display:flex;gap:12px;align-items:flex-start;font-size:16.5px;line-height:1.45}
+.deliver-list .ck{width:26px;height:26px;border-radius:50%;background:var(--green-soft);color:var(--green);display:grid;place-items:center;flex:none}
+.deliver-list .ck svg{width:15px;height:15px}
 
 /* ladder */
-.ladder{background:var(--dark);color:#F4E8DD}
+.ladder{background:radial-gradient(90% 60% at 50% 0%,#3A2A21 0%,var(--dark) 60%);color:#F4E8DD;overflow:hidden}
 .ladder h2{color:#fff}
 .ladder .lead{color:#E7D7C9}
-.ladder .eyebrow{color:#FFB48A}
-.steps{list-style:none;margin-top:34px;display:grid;gap:12px;counter-reset:s}
-.step{position:relative;display:grid;grid-template-columns:52px 1fr;gap:14px;background:var(--dark-2);border:1px solid #3d322b;border-radius:16px;padding:18px 18px 18px 16px}
-.step .num{width:52px;height:52px;border-radius:14px;background:linear-gradient(160deg,var(--terra-2),var(--terra));color:#fff;display:grid;place-items:center;font-weight:800;font-size:15px;line-height:1;text-align:center}
-.step .num small{display:block;font-size:10.5px;font-weight:700;letter-spacing:.06em;opacity:.9;margin-bottom:2px}
+.stairs{display:flex;align-items:flex-end;gap:6px;margin:34px 0 8px;height:250px;padding:0 2px}
+.stair{flex:1;border-radius:12px 12px 4px 4px;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding-top:8px;min-width:0}
+.stair img{width:44px;height:44px;margin-top:-34px;filter:drop-shadow(0 8px 10px rgba(0,0,0,.35))}
+.stair b{font-size:12px;color:#fff;margin-top:4px;line-height:1;text-align:center}
+.stair b small{display:block;font-size:9.5px;letter-spacing:.06em;opacity:.8;font-weight:700}
+.stair.free{background:linear-gradient(180deg,#2E7D4D,#1F5C38)}
+.stair.mix{background:linear-gradient(180deg,#2E7D4D 0%,#2E7D4D 50%,#B4512C 50%,#8E3D1F 100%)}
+.stair.pro{background:linear-gradient(180deg,var(--terra-2),#8E3D1F)}
+.stair-legend{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center;font-size:13.5px;color:#E2D3C5;margin-top:14px}
+.stair-legend span{display:inline-flex;align-items:center;gap:7px}
+.stair-legend i{width:14px;height:14px;border-radius:4px;display:inline-block}
+.steps{list-style:none;margin-top:30px;display:grid;gap:12px}
+.step{display:grid;grid-template-columns:64px 1fr;gap:14px;background:linear-gradient(180deg,#2F2620,#29211C);border:1px solid #42352C;border-radius:18px;padding:18px 16px}
+.step .sic{width:64px;height:64px;border-radius:16px;background:radial-gradient(circle at 30% 25%,#4A3A30,#2A211C);display:grid;place-items:center;position:relative;border:1px solid #4d3e33}
+.step .sic img{width:50px;height:50px}
+.step .sic em{position:absolute;bottom:-7px;left:50%;transform:translateX(-50%);font-style:normal;font-size:10.5px;font-weight:800;background:var(--terra);color:#fff;border-radius:999px;padding:2px 8px;white-space:nowrap}
 .step h3{color:#fff;font-size:18.5px;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
-.step .degree{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#FFB48A;display:block;margin-bottom:3px}
+.step .degree{font-size:11.5px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:#FFB48A;display:block;margin-bottom:4px}
 .step p{font-size:15.5px;color:#E2D3C5;margin-top:6px;line-height:1.5}
-.step .out{display:flex;gap:8px;align-items:flex-start;margin-top:10px;font-size:14.5px;color:#fff;font-weight:600}
+.step .out{display:flex;gap:8px;align-items:flex-start;margin-top:10px;font-size:14.5px;color:#fff;font-weight:700;background:rgba(110,226,154,.08);border:1px solid rgba(110,226,154,.2);border-radius:10px;padding:8px 10px}
 .step .out svg{width:18px;height:18px;color:#6EE29A;flex:none;margin-top:2px}
-.badge{font-size:11px;font-weight:800;letter-spacing:.06em;padding:3px 8px;border-radius:999px;line-height:1.3}
+.badge{font-size:10.5px;font-weight:800;letter-spacing:.07em;padding:3px 8px;border-radius:999px;line-height:1.3}
 .b-free{background:#DDF5E5;color:#0B6B2E}
 .b-pro{background:#FFE1CF;color:#8A3413}
-.ladder-note{margin-top:22px;font-size:14.5px;color:#D9C8B9;background:#2a211c;border:1px dashed #4a3b31;border-radius:14px;padding:14px 16px}
+.ladder-note{margin-top:22px;font-size:15px;color:#E2D3C5;background:#2a211c;border:1px dashed #5a4839;border-radius:16px;padding:16px 18px;display:flex;gap:12px}
+.ladder-note svg{width:22px;height:22px;color:#FFB48A;flex:none;margin-top:2px}
 .ladder-note b{color:#fff}
-.ladder .trust{color:#D9C8B9}
-.ladder .trust svg{color:#6EE29A}
 
-/* inside */
-.gallery{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 20px 18px;margin:26px -20px 0;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
-.gallery figure{flex:0 0 74%;max-width:300px;scroll-snap-align:center}
-.gallery img{border-radius:12px;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff;aspect-ratio:560/777;object-fit:cover;width:100%}
-.gallery figcaption{font-size:14px;color:var(--muted);margin-top:10px;font-weight:600;line-height:1.35}
-.swipe-hint{font-size:13px;color:var(--muted);display:flex;align-items:center;gap:6px;justify-content:center;margin-top:4px}
-.inside-list{list-style:none;display:grid;gap:10px;margin-top:28px}
-.inside-list li{display:flex;gap:12px;align-items:flex-start;font-size:16.5px;line-height:1.45}
+/* inside carousel */
+.inside{background:var(--cream)}
+.carousel{position:relative;margin-top:28px}
+.track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 20px 26px;margin:0 -20px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 76%;max-width:320px;scroll-snap-align:start;scroll-margin-left:20px;background:none;border:0;padding:0;text-align:left;cursor:zoom-in;font:inherit;color:inherit}
+.slide .ph{display:block;border-radius:14px;overflow:hidden;box-shadow:0 22px 40px -22px rgba(80,35,10,.6);border:1px solid var(--line);background:#fff;aspect-ratio:620/876;position:relative}
+.slide .ph img{width:100%;height:100%;object-fit:cover;object-position:top}
+.slide .ph .zoom{position:absolute;right:10px;bottom:10px;background:rgba(34,27,23,.82);color:#fff;font-size:12px;font-weight:700;border-radius:999px;padding:5px 10px;display:flex;gap:5px;align-items:center}
+.slide .ph .zoom svg{width:14px;height:14px}
+.slide .cap{display:block;font-size:14px;color:var(--muted);margin-top:12px;font-weight:600;line-height:1.35}
+.slide .cap b{color:var(--terra);display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.car-nav{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:2px}
+.car-btn{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;display:grid;place-items:center;cursor:pointer;box-shadow:0 6px 14px -8px rgba(80,35,10,.5);color:var(--ink)}
+.car-btn svg{width:20px;height:20px}
+.dots{display:flex;gap:6px}
+.dots button{width:8px;height:8px;border-radius:999px;border:0;background:var(--sand-2);cursor:pointer;padding:0;transition:width .2s,background .2s}
+.dots button.on{width:22px;background:var(--terra)}
+.inside-list{list-style:none;display:grid;gap:12px;margin-top:34px}
+.inside-list li{display:flex;gap:12px;align-items:flex-start;font-size:16.5px;line-height:1.45;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px}
 .inside-list svg{width:22px;height:22px;flex:none;color:var(--green);margin-top:1px}
+dialog.lb{border:0;padding:0;background:transparent;max-width:min(94vw,680px);max-height:92vh;margin:auto}
+dialog.lb::backdrop{background:rgba(20,15,12,.86)}
+dialog.lb img{max-height:86vh;width:auto;max-width:100%;border-radius:10px;margin:0 auto}
+dialog.lb .x{position:fixed;top:14px;right:14px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;font-size:24px;line-height:1;cursor:pointer;font-weight:700}
+dialog.lb p{color:#F2E4D7;text-align:center;font-size:14px;margin-top:10px}
+
+/* devices */
+.devices{background:linear-gradient(180deg,#F7ECE0,var(--sand));overflow:hidden}
+.dev-img{margin-top:26px}
+.dev-feats{display:grid;gap:12px;margin-top:26px}
+.dev-feat{display:flex;gap:14px;align-items:center;background:rgba(255,255,255,.75);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.dev-feat .fi{width:46px;height:46px;border-radius:13px;background:var(--dark);color:#FFB48A;display:grid;place-items:center;flex:none}
+.dev-feat .fi svg{width:22px;height:22px}
+.dev-feat b{display:block;font-size:16px;line-height:1.25}
+.dev-feat span{font-size:14.5px;color:var(--muted);line-height:1.4;display:block}
 
 /* compare table */
-.compare{background:var(--sand)}
-.ctable{margin-top:26px;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:#fff}
+.ctable{margin-top:26px;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:#fff;box-shadow:var(--shadow)}
 .crow{display:grid;grid-template-columns:1fr 1fr}
-.crow>div{padding:14px 14px;font-size:15px;line-height:1.4;border-top:1px solid var(--line)}
-.crow>div:first-child{color:var(--muted);border-right:1px solid var(--line)}
-.crow>div:last-child{font-weight:600;background:#FFFCF8}
-.crow.head>div{border-top:0;font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
-.crow.head>div:first-child{background:#F7EFE6;color:var(--muted)}
-.crow.head>div:last-child{background:var(--dark);color:#FFC4A0}
+.crow>div{padding:14px 14px;font-size:15px;line-height:1.4;border-top:1px solid var(--line);display:flex;gap:8px;align-items:flex-start}
+.crow>div svg{width:17px;height:17px;flex:none;margin-top:2px}
+.crow>div:first-child{color:var(--muted);border-right:1px solid var(--line);background:#FFFBF8}
+.crow>div:first-child svg{color:#C2411C}
+.crow>div:last-child{font-weight:700;background:#F6FCF8}
+.crow>div:last-child svg{color:var(--green)}
+.crow.head>div{border-top:0;font-weight:800;font-size:12.5px;letter-spacing:.07em;text-transform:uppercase;align-items:center}
+.crow.head>div:first-child{background:#F3E8DE;color:var(--muted)}
+.crow.head>div:last-child{background:var(--green);color:#fff}
 
 /* for who */
 .who-grid{display:grid;gap:16px;margin-top:26px}
 .who{border-radius:var(--radius);padding:24px;border:1px solid var(--line);background:#fff}
-.who.yes{border-color:#BFE5CB;background:#F6FCF8}
+.who.yes{border:2px solid #9FD8B2;background:#F6FCF8}
 .who.no{background:#FFF8F4;border-color:#F0D3C3}
-.who h3{display:flex;align-items:center;gap:10px;margin-bottom:12px}
-.who h3 svg{width:26px;height:26px;flex:none}
+.who h3{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.who h3 svg{width:28px;height:28px;flex:none}
 .who.yes h3 svg{color:var(--green)}
 .who.no h3 svg{color:var(--terra)}
-.who ul{list-style:none;display:grid;gap:10px}
-.who li{padding-left:22px;position:relative;font-size:16px;line-height:1.45}
-.who li::before{content:"";position:absolute;left:4px;top:.62em;width:8px;height:8px;border-radius:50%;background:currentColor;opacity:.35}
+.who ul{list-style:none;display:grid;gap:11px}
+.who li{display:flex;gap:10px;font-size:16px;line-height:1.45}
+.who li svg{width:18px;height:18px;flex:none;margin-top:3px}
+.who.yes li svg{color:var(--green)}
+.who.no li svg{color:var(--terra)}
 
 /* bonus */
-.bonus-grid{display:grid;gap:14px;margin-top:28px}
-.bonus{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:start;background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px}
-.bonus .bi{width:48px;height:48px;border-radius:14px;background:var(--terra-soft);color:var(--terra);display:grid;place-items:center}
-.bonus .bi svg{width:24px;height:24px}
-.bonus .bn{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--terra)}
-.bonus h3{font-size:18px;margin:2px 0 4px}
-.bonus p{font-size:15.5px;color:var(--muted);line-height:1.45}
-.bonus .val{font-size:13.5px;font-weight:700;color:var(--ink-2);margin-top:6px}
-.bonus .val s{color:var(--muted)}
+.bonus-sec{background:var(--dark);color:#F4E8DD}
+.bonus-sec h2{color:#fff}
+.bonus-sec .lead{color:#E2D3C5}
+.bonus-grid{display:grid;gap:18px;margin-top:30px}
+.bonus{background:linear-gradient(180deg,#F7ECE0,#FBF6F0);color:var(--ink);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;border:1px solid #4a3b31}
+.bonus .bimg{background:radial-gradient(80% 70% at 50% 40%,#FFF 0%,#F3E1CF 70%,#EAD2BC 100%);padding:14px 14px 0;position:relative}
+.bonus .bimg img{width:100%;max-width:400px;margin:0 auto;aspect-ratio:640/540;object-fit:contain}
+.bonus .bn{position:absolute;left:14px;top:14px;background:var(--terra);color:#fff;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:6px 11px;border-radius:999px;box-shadow:0 6px 14px -6px rgba(140,50,15,.6)}
+.bonus .free{position:absolute;right:14px;top:14px;background:var(--green);color:#fff;font-size:11.5px;font-weight:800;letter-spacing:.06em;padding:6px 10px;border-radius:999px}
+.bonus .bbody{padding:18px 20px 20px;flex:1;display:flex;flex-direction:column}
+.bonus h3{font-size:19px;margin-bottom:6px}
+.bonus p{font-size:15.5px;color:var(--muted);line-height:1.45;flex:1}
+.bonus .val{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:14px;padding-top:12px;border-top:1px dashed var(--sand-2);font-size:14px;font-weight:700;color:var(--muted)}
+.bonus .val s{color:#9b8b7d}
+.bonus .val b{color:var(--green);font-size:15px}
 
 /* offer */
-.offer{background:linear-gradient(180deg,var(--cream),var(--sand))}
-.offer-card{margin:30px auto 0;max-width:560px;background:#fff;border-radius:24px;border:2px solid var(--terra-2);box-shadow:0 30px 60px -30px rgba(120,50,15,.45);overflow:hidden}
-.offer-head{background:var(--dark);color:#fff;padding:22px 22px 20px;display:flex;gap:16px;align-items:center}
-.offer-head img{width:84px;border-radius:8px;flex:none;box-shadow:0 8px 20px -8px #000}
-.offer-head b{display:block;font-size:18px;line-height:1.25}
-.offer-head span{font-size:13.5px;color:#E6D5C6;display:block;margin-top:4px}
-.stack{list-style:none;padding:12px 22px 4px}
-.stack li{display:flex;justify-content:space-between;gap:14px;padding:12px 0;border-bottom:1px dashed var(--line);font-size:15.5px;line-height:1.35}
-.stack li span:first-child{display:flex;gap:10px;align-items:flex-start}
-.stack li svg{width:19px;height:19px;color:var(--green);flex:none;margin-top:1px}
-.stack li .v{white-space:nowrap;color:var(--muted);font-weight:600}
-.price-box{text-align:center;padding:18px 22px 26px}
-.price-box .from{font-size:16px;color:var(--muted)}
-.price-box .from s{font-weight:700}
-.price-box .now{font-size:15px;font-weight:700;margin-top:8px;color:var(--ink-2)}
-.price{font-size:68px;font-weight:800;letter-spacing:-.04em;line-height:1;margin:6px 0 6px;color:var(--ink)}
-.price sup{font-size:26px;vertical-align:top;position:relative;top:10px;margin-right:4px;letter-spacing:0}
-.price-box .once{font-size:14.5px;color:var(--muted);font-weight:600}
+.offer{background:radial-gradient(100% 60% at 50% 0%,#F7E3D2 0%,var(--sand) 60%,#EFDCC8 100%)}
+.offer-card{margin:26px auto 0;max-width:600px;background:#fff;border-radius:28px;box-shadow:0 40px 80px -40px rgba(120,50,15,.6);overflow:hidden;border:1px solid var(--line);position:relative}
+.offer-ribbon{background:var(--dark);color:#fff;text-align:center;font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:10px}
+.offer-ribbon b{color:#FFB48A}
+.offer-visual{background:#F4E5D6}
+.offer-visual img{width:100%}
+.stack{list-style:none;padding:8px 22px 4px}
+.stack li{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:12px 0;border-bottom:1px dashed var(--line);font-size:15.5px;line-height:1.35}
+.stack li span:first-child{display:flex;gap:10px;align-items:center}
+.stack li .sx{width:24px;height:24px;border-radius:50%;background:var(--green-soft);color:var(--green);display:grid;place-items:center;flex:none}
+.stack li .sx svg{width:14px;height:14px}
+.stack li .v{white-space:nowrap;color:#9b8b7d;font-weight:700;text-decoration:line-through}
+.price-box{text-align:center;padding:18px 22px 28px;position:relative}
+.price-box .from{font-size:16px;color:var(--muted);font-weight:600}
+.price-box .from s{font-weight:800;color:#B3401C}
+.price-box .now{font-size:15px;font-weight:800;margin-top:6px;color:var(--ink-2);text-transform:uppercase;letter-spacing:.06em}
+.price{font-size:80px;font-weight:800;letter-spacing:-.045em;line-height:1;margin:4px 0 6px;color:var(--green)}
+.price sup{font-size:28px;vertical-align:top;position:relative;top:12px;margin-right:4px;letter-spacing:0;color:var(--ink)}
+.price-box .once{font-size:14.5px;color:var(--muted);font-weight:700}
 .price-box .cta{margin:18px auto 0}
-.price-box .trust{margin-top:12px}
-.anchor-note{font-size:14.5px;color:var(--muted);margin-top:18px;text-align:center}
+.pay{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:14px}
+.pay span{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:800;color:var(--ink-2);background:#F6EFE8;border:1px solid var(--line);border-radius:8px;padding:6px 10px}
+.pay svg{width:15px;height:15px;color:var(--ink-2)}
+.anchor-note{font-size:14.5px;color:var(--muted);margin:18px auto 0;text-align:center;max-width:560px}
 
 /* guarantee */
-.guarantee .g-card{display:grid;gap:22px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:24px;padding:28px 22px;margin-top:8px}
-.seal{width:150px;height:150px;margin:0 auto}
-.guarantee h2{margin-bottom:12px}
+.guarantee{background:var(--cream)}
+.g-card{display:grid;gap:22px;align-items:center;background:#fff;border:2px solid var(--sand-2);border-radius:28px;padding:30px 22px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.g-card::before{content:"";position:absolute;right:-80px;top:-80px;width:240px;height:240px;border-radius:50%;background:radial-gradient(closest-side,var(--terra-soft),transparent)}
+.seal{width:190px;height:auto;margin:0 auto;filter:drop-shadow(0 16px 20px rgba(120,45,15,.35));position:relative}
+.g-card h2{margin-bottom:12px}
+.g-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:18px}
+.g-steps div{background:var(--cream);border:1px solid var(--line);border-radius:12px;padding:10px 8px;text-align:center;font-size:13px;font-weight:700;line-height:1.3;color:var(--ink-2)}
+.g-steps b{display:block;font-size:20px;color:var(--terra)}
 
 /* faq */
 .faq{background:var(--sand)}
 .faq-list{margin-top:26px;display:grid;gap:10px}
-.faq details{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
-.faq summary{list-style:none;cursor:pointer;padding:18px 52px 18px 18px;font-weight:700;font-size:16.5px;line-height:1.35;position:relative}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 6px 16px -14px rgba(80,35,10,.5)}
+.faq summary{list-style:none;cursor:pointer;padding:18px 56px 18px 18px;font-weight:800;font-size:16.5px;line-height:1.35;position:relative}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"";position:absolute;right:20px;top:50%;width:11px;height:11px;border-right:2.5px solid var(--terra);border-bottom:2.5px solid var(--terra);transform:translateY(-70%) rotate(45deg);transition:transform .2s}
-.faq details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
+.faq summary::after{content:"+";position:absolute;right:16px;top:50%;transform:translateY(-50%);width:28px;height:28px;border-radius:50%;background:var(--terra-soft);color:var(--terra);display:grid;place-items:center;font-size:20px;font-weight:800;line-height:28px;text-align:center;transition:transform .2s}
+.faq details[open] summary::after{content:"–";background:var(--terra);color:#fff}
 .faq .ans{padding:0 18px 18px;color:var(--ink-2);font-size:16px;line-height:1.55}
 .faq .ans p+p{margin-top:10px}
 
 /* final */
-.final{background:var(--dark);color:#F4E8DD;text-align:center}
+.final{background:radial-gradient(90% 70% at 50% 100%,#3A2A21 0%,var(--dark) 65%);color:#F4E8DD;text-align:center;overflow:hidden}
 .final h2{color:#fff}
 .final .lead{color:#E7D7C9}
-.final .trust{color:#D9C8B9}
-.final .trust svg{color:#6EE29A}
+.final-img{max-width:520px;margin:6px auto 0}
 .final .ps{margin-top:26px;font-size:14.5px;color:#CDBBAA}
 
 /* footer */
@@ -244,172 +350,266 @@ footer{background:#18120F;color:#BFAE9F;font-size:13.5px;line-height:1.6;padding
 footer p+p{margin-top:10px}
 footer a{color:#F0DCCB}
 footer .links{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:14px}
+.indep{display:inline-flex;gap:8px;align-items:center;background:#241b16;border:1px solid #3a2e27;border-radius:10px;padding:8px 12px;color:#E8D6C6;font-weight:600}
 
 /* sticky mobile CTA */
-.sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(251,246,240,.96);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .25s ease;display:flex;align-items:center;gap:12px}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(34,27,23,.96);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-top:1px solid #3a2e27;transform:translateY(110%);transition:transform .25s ease;display:flex;align-items:center;gap:12px}
 .sticky.show{transform:translateY(0)}
-.sticky .sp{flex:none;line-height:1.1}
-.sticky .sp s{font-size:12.5px;color:var(--muted)}
-.sticky .sp b{display:block;font-size:21px}
-.sticky .cta{min-height:52px;font-size:16px;padding:10px 14px;max-width:none;flex:1}
+.sticky .sp{flex:none;line-height:1.1;color:#fff}
+.sticky .sp s{font-size:12.5px;color:#BFAE9F}
+.sticky .sp b{display:block;font-size:22px}
+.sticky .cta{min-height:52px;font-size:16px;padding:10px 14px;max-width:none;flex:1;flex-direction:row;white-space:nowrap}
 
-.reveal{opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s ease}
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .55s ease,transform .55s ease}
 .reveal.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}.strip .marq,.cta.pulse::after{animation:none}}
 
 @media (min-width:600px){
-  .spec-grid{grid-template-columns:repeat(4,1fr)}
-  .versus{grid-template-columns:1fr 1fr}
-  .gallery figure{flex-basis:44%}
+  .ba{grid-template-columns:1fr 1fr}
+  .slide{flex-basis:44%}
   .bonus-grid{grid-template-columns:1fr 1fr}
+  .dev-feats{grid-template-columns:repeat(3,1fr)}
+  .stairs{gap:10px;height:280px}
+  .stair img{width:56px;height:56px;margin-top:-42px}
+  .stair b{font-size:14px}
 }
 @media (min-width:900px){
   body{font-size:18px}
-  section{padding:96px 0}
-  .hero{padding:56px 0 72px}
-  .hero-grid{grid-template-columns:1.15fr .85fr;column-gap:56px;row-gap:18px;grid-template-areas:'text media' 'sub media' 'cta media';align-items:end}
-  .hero-cta{align-self:start}
-  .hero-sub{align-self:start}
-  .hero-media img{max-height:none;width:100%;max-width:420px;border-radius:20px}
+  section{padding:104px 0}
+  .hero{background-image:url(assets/v2-hero-bg.webp);background-position:center;padding:54px 0 76px}
+  .hero::before{background:linear-gradient(90deg,rgba(251,246,240,.95) 0%,rgba(251,246,240,.7) 42%,rgba(251,246,240,0) 70%)}
+  .hero-grid{grid-template-columns:1.02fr 1fr;column-gap:40px;grid-template-areas:'text media' 'cta media';align-items:center}
+  .hero-text{grid-area:text;align-self:end}
+  .hero-media{grid-area:media;margin:0 -60px 0 -10px}
+  .hero-cta{grid-area:cta;align-self:start}
   .hero .cta-row{align-items:flex-start}
   .hero .trust{justify-content:flex-start}
-  .who-grid{grid-template-columns:1fr 1fr}
-  .steps{grid-template-columns:1fr}
-  .step{grid-template-columns:64px 1fr;padding:22px 24px}
-  .step .num{width:64px;height:64px;font-size:18px}
-  .gallery{margin:30px 0 0;padding:8px 0 18px;justify-content:center;flex-wrap:wrap;overflow:visible}
-  .gallery figure{flex:0 0 calc(33.333% - 11px);max-width:330px}
-  .swipe-hint{display:none}
-  .guarantee .g-card{grid-template-columns:180px 1fr;padding:40px}
-  .seal{width:180px;height:180px}
-  .sticky{display:none}
-  footer{padding-bottom:40px}
-}
-@media (min-width:1100px){
+  .hero-badge{width:104px;height:104px;font-size:13px;right:6%;top:4%}
+  .hero-badge b{font-size:28px}
+  .mini-specs{max-width:520px}
+  .pain-grid{grid-template-columns:.9fr 1.1fr;gap:48px}
+  .deliver-grid{grid-template-columns:1fr 1fr;gap:56px}
+  .ba{grid-template-columns:1fr auto 1fr;align-items:stretch;gap:20px}
+  .vs{display:grid;place-items:center;align-self:center;width:64px;height:64px;border-radius:50%;background:var(--dark);color:#fff;font-weight:800;font-size:15px;letter-spacing:.06em;box-shadow:0 12px 24px -10px rgba(0,0,0,.5)}
+  .stairs{height:340px;gap:14px;max-width:900px;margin-left:auto;margin-right:auto}
+  .stair img{width:72px;height:72px;margin-top:-54px}
   .steps{grid-template-columns:1fr 1fr}
   .steps .step:last-child{grid-column:1 / -1}
+  .step{grid-template-columns:76px 1fr;padding:22px}
+  .step .sic{width:76px;height:76px}
+  .step .sic img{width:60px;height:60px}
+  .track{margin:0;padding:10px 4px 26px}
+  .slide{flex-basis:calc(25% - 12px);max-width:none}
+  .who-grid{grid-template-columns:1fr 1fr}
+  .bonus-grid{grid-template-columns:repeat(6,1fr)}
+  .bonus-grid .bonus{grid-column:span 2}
+  .bonus-grid .bonus:nth-child(4){grid-column:2 / span 2}
+  .bonus-grid .bonus:nth-child(5){grid-column:4 / span 2}
+  .g-card{grid-template-columns:220px 1fr;padding:44px}
+  .seal{width:220px}
+  .sticky{display:none}
+  footer{padding-bottom:40px}
 }
 </style>
 </head>
 <body>
 
 <!-- Urgência honesta: sem contador. Se for subir o preço numa data real, troque o texto abaixo por "R$ 27 até DD/MM, depois R$ 37". -->
-<div class="topbar">Preço de lançamento: <b>R$ 27</b> · Edição dez/2026</div>
+<div class="topbar"><span class="dot" aria-hidden="true"></span>Preço de lançamento: <b>R$ 27</b> · Edição dez/2026</div>
 
 <header class="hero" id="topo">
   <div class="wrap hero-grid">
     <div class="hero-text">
       <div class="pills" aria-label="Destaques">
-        <span class="pill">Guia em PDF · 86 págs · 7 dias · ~30 min/dia</span>
+        <span class="pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5v14z"/></svg>Guia em PDF ilustrado</span>
+        <span class="pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4v-4h4v-4h4V8h4V4"/></svg>Sem programar</span>
       </div>
       <h1>Pare de conversar com o Claude. <span class="hl">Comece a delegar para ele.</span></h1>
+      <p class="sub">Em 7 dias, o Claude deixa de só responder e passa a <b>entregar trabalho pronto</b>: documentos, planilhas e apresentações para baixar.</p>
     </div>
-    <p class="sub hero-sub">Em 7 dias, o Claude deixa de só responder e passa a entregar trabalho pronto: documentos, planilhas e apresentações para baixar. Sem programar.</p>
     <div class="hero-media">
       <picture>
-        <source media="(min-width: 900px)" srcset="assets/capa-vertical.webp" width="560" height="835">
-        <img src="assets/hero-mockup-sm.webp" width="360" height="414" alt="Capa do guia Claude Trabalhando por Você: a Escada da Delegação em 7 dias, no tablet e no celular" fetchpriority="high" decoding="async">
+        <source media="(min-width: 900px)" srcset="assets/v2-bundle-1100.webp" width="1100" height="787">
+        <img src="assets/v2-bundle-720.webp" width="720" height="515" alt="O guia Claude Trabalhando por Você em capa 3D, com páginas no tablet e no celular e os bônus em PDF" fetchpriority="high" decoding="async">
       </picture>
+      <div class="hero-badge" aria-hidden="true"><span><b>+5</b>BÔNUS</span></div>
     </div>
     <div class="hero-cta">
-      <div class="cta-row" style="margin-top:0">
-        <a class="cta buy" href="https://pay.cakto.com.br/ye4gh7x_1542218" data-pos="hero">QUERO O CLAUDE TRABALHANDO POR MIM<small>R$ 27 · pagamento único</small></a>
+      <div class="cta-row">
+        <a class="cta buy pulse" href="https://pay.cakto.com.br/ye4gh7x_1542218" data-pos="hero">QUERO O CLAUDE TRABALHANDO POR MIM<small>R$ 27 · pagamento único</small></a>
         <div class="trust">
           <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>Acesso imediato</span>
           <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>Garantia de 7 dias</span>
           <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>Pix ou cartão</span>
         </div>
       </div>
+      <div class="mini-specs" aria-label="O guia em números">
+        <div><b>86</b><span>páginas</span></div>
+        <div><b>7</b><span>degraus</span></div>
+        <div><b>~30</b><span>min por dia</span></div>
+        <div><b>60</b><span>pedidos prontos</span></div>
+      </div>
     </div>
   </div>
 </header>
 
-<div class="specs">
-  <div class="wrap spec-grid">
-    <div class="spec"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5v14z"/><path d="M6.5 17A2.5 2.5 0 0 0 4 19.5 2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></div><div><b>86 páginas</b><span>com telas ilustradas</span></div></div>
-    <div class="spec"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4v-4h4v-4h4V8h4V4"/></svg></div><div><b>7 degraus</b><span>um por dia, em ordem</span></div></div>
-    <div class="spec"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><b>~30 min</b><span>por dia, no seu ritmo</span></div></div>
-    <div class="spec"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></svg></div><div><b>60 pedidos</b><span>prontos para copiar</span></div></div>
-  </div>
-</div>
+<div class="strip" aria-hidden="true"><div class="marq">
+  <span>Documentos prontos<i></i>Planilhas<i></i>Apresentações<i></i>Resumos de PDFs<i></i>Tarefas agendadas<i></i>Dias 1 a 4 no plano grátis<i></i></span>
+  <span>Documentos prontos<i></i>Planilhas<i></i>Apresentações<i></i>Resumos de PDFs<i></i>Tarefas agendadas<i></i>Dias 1 a 4 no plano grátis<i></i></span>
+</div></div>
 
 <main>
 
-<section id="dor">
-  <div class="wrap narrow">
-    <span class="eyebrow">Soa familiar?</span>
-    <h2>Quando a IA “não ajuda”, quase nunca o problema é a IA.</h2>
-    <ul class="pain-list">
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>O pedido sai simples e a resposta volta genérica, com cara de texto de robô.</li>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 4v6h-6"/><path d="M20.5 15a9 9 0 1 1-2.1-9.4L23 10"/></svg>Copia, cola, ajeita, pede de novo… e no fim quase tudo é feito à mão.</li>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg>Todo mundo fala que “o Claude fez o relatório inteiro”, mas ninguém mostra como.</li>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/></svg>A tela em branco abre e a dúvida é sempre a mesma: “o que eu peço?”</li>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>A resposta vem em texto, e ainda falta transformar aquilo em documento, planilha ou slide.</li>
-    </ul>
-    <p class="callout">Não é falta de jeito para tecnologia. É que ninguém mostrou <span class="hl">a escada</span>.</p>
+<section class="pain" id="dor">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Soa familiar?</span>
+      <h2>Quando a IA “não ajuda”, quase nunca o problema é a IA.</h2>
+    </div>
+    <div class="pain-grid">
+      <div class="pain-img reveal">
+        <img src="assets/v2-duvida.webp" width="720" height="720" loading="lazy" decoding="async" alt="Ilustração: pessoa confusa diante do notebook, com uma resposta longa e genérica saindo da tela">
+        <span class="tag">Hoje</span>
+      </div>
+      <div>
+        <ul class="pain-list">
+          <li><span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>O pedido sai simples e a resposta volta genérica, com cara de texto de robô.</li>
+          <li><span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 4v6h-6"/><path d="M20.5 15a9 9 0 1 1-2.1-9.4L23 10"/></svg></span>Copia, cola, ajeita, pede de novo… e no fim quase tudo é feito à mão.</li>
+          <li><span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg></span>Todo mundo fala que “o Claude fez o relatório inteiro”, mas ninguém mostra como.</li>
+          <li><span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/></svg></span>A tela em branco abre e a dúvida é sempre a mesma: “o que eu peço?”</li>
+          <li><span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg></span>A resposta vem em texto, e ainda falta transformar aquilo em documento, planilha ou slide.</li>
+        </ul>
+        <p class="callout"><img src="assets/v2-ic-pedir.webp" width="144" height="144" loading="lazy" alt="" aria-hidden="true"><span>Não é falta de jeito para tecnologia. É que ninguém mostrou <span class="hl">a escada</span>.</span></p>
+      </div>
+    </div>
   </div>
 </section>
 
 <section class="shift" id="virada">
-  <div class="wrap narrow">
-    <span class="eyebrow">A virada</span>
-    <h2>Prompt é só o primeiro degrau.</h2>
-    <p class="lead">A maioria das pessoas para nele: pergunta, recebe texto, copia. Quem tira trabalho pronto do Claude faz outra coisa: <b>delega</b>. Entrega o material, dá uma base, pede o arquivo pronto, conecta os apps e deixa a tarefa rodando.</p>
-    <div class="versus">
-      <div class="vcard">
-        <div class="tag">Conversar</div>
-        <p>Você pergunta. Ele responde em texto. O resto do trabalho continua com você.</p>
+  <div class="wrap">
+    <div class="sec-head center center-text" style="text-align:center">
+      <span class="eyebrow">A virada</span>
+      <h2>Prompt é só o primeiro degrau.</h2>
+      <p class="lead">A maioria para nele: pergunta, recebe texto, copia. Quem tira trabalho pronto do Claude faz outra coisa: <b>delega</b>. Entrega o material, dá uma base, pede o arquivo pronto, conecta os apps e deixa a tarefa rodando.</p>
+    </div>
+    <div class="ba">
+      <div class="ba-card bad reveal">
+        <img src="assets/v2-antes.webp" width="720" height="720" loading="lazy" decoding="async" alt="Antes: pessoa sobrecarregada, cercada de papéis">
+        <div class="cap">
+          <span class="lab"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>Conversar</span>
+          <p>Você pergunta. Ele responde em texto. O resto do trabalho continua com você.</p>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>Explica tudo de novo a cada conversa</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>Monta o arquivo final à mão</li>
+          </ul>
+        </div>
       </div>
-      <div class="vcard good">
-        <div class="tag">Delegar</div>
-        <p>Você passa a tarefa com contexto e material. Ele devolve o arquivo pronto para revisar.</p>
+      <div class="vs" aria-hidden="true">VS</div>
+      <div class="ba-card good reveal">
+        <img src="assets/v2-depois.webp" width="720" height="720" loading="lazy" decoding="async" alt="Depois: pessoa tranquila tomando café enquanto arquivos prontos aparecem com marcas de concluído">
+        <div class="cap">
+          <span class="lab"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Delegar</span>
+          <p>Você passa a tarefa com contexto e material. Ele devolve o arquivo pronto para revisar.</p>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Um Projeto que já sabe quem você é</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Word, Excel ou PowerPoint para baixar</li>
+          </ul>
+        </div>
       </div>
     </div>
     <p class="big-quote">Quem para no primeiro degrau recebe texto. <span class="hl">Quem sobe a escada recebe trabalho pronto.</span></p>
   </div>
 </section>
 
+<section id="entrega">
+  <div class="wrap deliver-grid">
+    <div class="deliver-img reveal">
+      <img src="assets/v2-cena-notebook.webp" width="720" height="720" loading="lazy" decoding="async" alt="Ilustração: pessoa no notebook enquanto documentos, planilhas e apresentações prontos saem da tela">
+      <span class="float-chip fc1"><i style="background:#2B5797">W</i>relatorio.docx</span>
+      <span class="float-chip fc2"><i style="background:#1E7145">X</i>controle.xlsx</span>
+      <span class="float-chip fc3"><i style="background:#C43E1C">P</i>reuniao.pptx</span>
+    </div>
+    <div>
+      <span class="eyebrow">O que muda na prática</span>
+      <h2>Do texto para copiar ao <span class="hl">arquivo pronto para baixar</span>.</h2>
+      <p class="lead">O guia mostra, tela por tela, como pedir ao Claude o resultado final, e não só uma resposta.</p>
+      <ul class="deliver-list">
+        <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span><b>Documentos de Word</b> prontos a partir das suas anotações</span></li>
+        <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span><b>Planilhas de Excel</b> com controle e fórmulas</span></li>
+        <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span><b>Apresentações de PowerPoint</b> montadas do zero</span></li>
+        <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span><b>PDFs longos</b> transformados em resumo e decisões</span></li>
+        <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span><b>Tarefas agendadas</b> que rodam no horário que você escolher (Pro)</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
 <section class="ladder" id="escada">
   <div class="wrap">
-    <div class="narrow">
-      <span class="eyebrow">O método</span>
+    <div class="sec-head center" style="text-align:center">
+      <span class="eyebrow on-dark">O método</span>
       <h2>A Escada da Delegação: 7 degraus, um por dia.</h2>
       <p class="lead">Cada dia sobe um degrau no quanto de trabalho o Claude faz por você. Cada um termina com uma tarefa curta e uma lista de verificação.</p>
     </div>
+
+    <div class="stairs" role="img" aria-label="Escada de 7 degraus: dias 1 a 4 no plano grátis, dia 5 parte grátis e parte Pro, dias 6 e 7 no Claude Pro">
+      <div class="stair free" style="height:24%"><img src="assets/v2-ic-pedir.webp" width="144" height="144" loading="lazy" alt=""><b><small>DIA</small>1</b></div>
+      <div class="stair free" style="height:34%"><img src="assets/v2-ic-material.webp" width="144" height="144" loading="lazy" alt=""><b><small>DIA</small>2</b></div>
+      <div class="stair free" style="height:44%"><img src="assets/v2-ic-base.webp" width="144" height="144" loading="lazy" alt=""><b><small>DIA</small>3</b></div>
+      <div class="stair free" style="height:55%"><img src="assets/v2-ic-pronto.webp" width="144" height="144" loading="lazy" alt=""><b><small>DIA</small>4</b></div>
+      <div class="stair mix" style="height:66%"><img src="assets/v2-ic-conectar.webp" width="144" height="144" loading="lazy" alt=""><b><small>DIA</small>5</b></div>
+      <div class="stair pro" style="height:78%"><img src="assets/v2-ic-lote.webp" width="144" height="144" loading="lazy" alt=""><b><small>DIA</small>6</b></div>
+      <div class="stair pro" style="height:90%"><img src="assets/v2-ic-soltar.webp" width="144" height="144" loading="lazy" alt=""><b><small>DIA</small>7</b></div>
+    </div>
+    <div class="stair-legend">
+      <span><i style="background:#2E7D4D"></i>Plano grátis do Claude</span>
+      <span><i style="background:linear-gradient(180deg,#2E7D4D 50%,#B4512C 50%)"></i>Parte grátis, parte Pro</span>
+      <span><i style="background:#C9623A"></i>Exige o Claude Pro</span>
+    </div>
+
     <ol class="steps">
-      <li class="step reveal"><div class="num"><span><small>DIA</small>1</span></div><div><span class="degree">Degrau 1 · Pedir</span><h3>A fórmula em quatro partes <span class="badge b-free">GRÁTIS</span></h3><p>Papel, contexto, tarefa e formato: o jeito de pedir para a resposta sair certa na primeira vez, e de corrigir sem começar do zero.</p><div class="out"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Você sai com: um texto difícil resolvido de primeira.</div></div></li>
-      <li class="step reveal"><div class="num"><span><small>DIA</small>2</span></div><div><span class="degree">Degrau 2 · Entregar o material</span><h3>Entregue seus documentos <span class="badge b-free">GRÁTIS</span></h3><p>PDFs, contratos, planilhas e até foto de um papel: o Claude lê, resume e trabalha em cima do que é seu.</p><div class="out"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Você sai com: um PDF pesado transformado em decisões.</div></div></li>
-      <li class="step reveal"><div class="num"><span><small>DIA</small>3</span></div><div><span class="degree">Degrau 3 · Dar uma base</span><h3>Monte sua base de trabalho <span class="badge b-free">GRÁTIS</span></h3><p>Projetos e memória: o Claude passa a saber quem você é, como você escreve e como você trabalha. Chega de se apresentar toda vez.</p><div class="out"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Você sai com: seu primeiro Projeto funcionando.</div></div></li>
-      <li class="step reveal"><div class="num"><span><small>DIA</small>4</span></div><div><span class="degree">Degrau 4 · Receber pronto</span><h3>Peça trabalho pronto <span class="badge b-free">GRÁTIS</span></h3><p>Em vez de texto para copiar, arquivos de Word, Excel e PowerPoint de verdade, prontos para baixar e ajustar na mesma conversa.</p><div class="out"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Você sai com: seu primeiro arquivo pronto, feito pelo Claude.</div></div></li>
-      <li class="step reveal"><div class="num"><span><small>DIA</small>5</span></div><div><span class="degree">Degrau 5 · Conectar</span><h3>Conecte o seu mundo <span class="badge b-free">GRÁTIS</span><span class="badge b-pro">PRO</span></h3><p>Drive, Gmail e agenda (em todos os planos) e, no plano pago, o Claude no navegador e dentro do Excel, Word e PowerPoint.</p><div class="out"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Você sai com: o Claude trabalhando com os seus arquivos reais.</div></div></li>
-      <li class="step reveal"><div class="num"><span><small>DIA</small>6</span></div><div><span class="degree">Degrau 6 · Delegar em lote</span><h3>Delegue uma pasta inteira <span class="badge b-pro">PRO</span></h3><p>Organizar, resumir, comparar e montar um relatório a partir de dezenas de arquivos de uma vez, enquanto você acompanha e aprova.</p><div class="out"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Você sai com: sua primeira tarefa delegada do começo ao fim.</div></div></li>
-      <li class="step reveal"><div class="num"><span><small>DIA</small>7</span></div><div><span class="degree">Degrau 7 · Soltar</span><h3>Deixe que ele trabalhe sem você <span class="badge b-pro">PRO</span></h3><p>Tarefas agendadas: o resumo da manhã, o fechamento de sexta, o aviso só quando algo mudou. Ele faz no horário que você escolher.</p><div class="out"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Você sai com: uma tarefa que se faz sozinha, todo dia.</div></div></li>
+      <li class="step reveal"><div class="sic"><img src="assets/v2-ic-pedir.webp" width="144" height="144" loading="lazy" alt=""><em>DIA 1</em></div><div><span class="degree">Degrau 1 · Pedir</span><h3>A fórmula em quatro partes <span class="badge b-free">GRÁTIS</span></h3><p>Papel, contexto, tarefa e formato: o jeito de pedir para a resposta sair certa na primeira vez, e de corrigir sem começar do zero.</p><div class="out"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Você sai com: um texto difícil resolvido de primeira.</div></div></li>
+      <li class="step reveal"><div class="sic"><img src="assets/v2-ic-material.webp" width="144" height="144" loading="lazy" alt=""><em>DIA 2</em></div><div><span class="degree">Degrau 2 · Entregar o material</span><h3>Entregue seus documentos <span class="badge b-free">GRÁTIS</span></h3><p>PDFs, contratos, planilhas e até foto de um papel: o Claude lê, resume e trabalha em cima do que é seu.</p><div class="out"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Você sai com: um PDF pesado transformado em decisões.</div></div></li>
+      <li class="step reveal"><div class="sic"><img src="assets/v2-ic-base.webp" width="144" height="144" loading="lazy" alt=""><em>DIA 3</em></div><div><span class="degree">Degrau 3 · Dar uma base</span><h3>Monte sua base de trabalho <span class="badge b-free">GRÁTIS</span></h3><p>Projetos e memória: o Claude passa a saber quem você é, como você escreve e como você trabalha. Chega de se apresentar toda vez.</p><div class="out"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Você sai com: seu primeiro Projeto funcionando.</div></div></li>
+      <li class="step reveal"><div class="sic"><img src="assets/v2-ic-pronto.webp" width="144" height="144" loading="lazy" alt=""><em>DIA 4</em></div><div><span class="degree">Degrau 4 · Receber pronto</span><h3>Peça trabalho pronto <span class="badge b-free">GRÁTIS</span></h3><p>Em vez de texto para copiar, arquivos de Word, Excel e PowerPoint de verdade, prontos para baixar e ajustar na mesma conversa.</p><div class="out"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Você sai com: seu primeiro arquivo pronto, feito pelo Claude.</div></div></li>
+      <li class="step reveal"><div class="sic"><img src="assets/v2-ic-conectar.webp" width="144" height="144" loading="lazy" alt=""><em>DIA 5</em></div><div><span class="degree">Degrau 5 · Conectar</span><h3>Conecte o seu mundo <span class="badge b-free">GRÁTIS</span><span class="badge b-pro">PRO</span></h3><p>Drive, Gmail e agenda (em todos os planos) e, no plano pago, o Claude no navegador e dentro do Excel, Word e PowerPoint.</p><div class="out"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Você sai com: o Claude trabalhando com os seus arquivos reais.</div></div></li>
+      <li class="step reveal"><div class="sic"><img src="assets/v2-ic-lote.webp" width="144" height="144" loading="lazy" alt=""><em>DIA 6</em></div><div><span class="degree">Degrau 6 · Delegar em lote</span><h3>Delegue uma pasta inteira <span class="badge b-pro">PRO</span></h3><p>Organizar, resumir, comparar e montar um relatório a partir de dezenas de arquivos de uma vez, enquanto você acompanha e aprova.</p><div class="out"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Você sai com: sua primeira tarefa delegada do começo ao fim.</div></div></li>
+      <li class="step reveal"><div class="sic"><img src="assets/v2-ic-soltar.webp" width="144" height="144" loading="lazy" alt=""><em>DIA 7</em></div><div><span class="degree">Degrau 7 · Soltar</span><h3>Deixe que ele trabalhe sem você <span class="badge b-pro">PRO</span></h3><p>Tarefas agendadas: o resumo da manhã, o fechamento de sexta, o aviso só quando algo mudou. Ele faz no horário que você escolher.</p><div class="out"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Você sai com: uma tarefa que se faz sozinha, todo dia.</div></div></li>
     </ol>
-    <p class="ladder-note"><b>Sem letra miúda:</b> os Dias 1 a 4 funcionam no plano grátis do Claude. O Dia 5 tem partes grátis e partes do plano pago. Os Dias 6 e 7 (delegar pastas e tarefas agendadas) exigem o <b>Claude Pro</b>, que é assinado à parte, direto com a Anthropic. O próprio guia recomenda: não pague nada antes de terminar os Dias 1 a 4.</p>
-    <div class="cta-row">
-      <a class="cta buy" href="https://pay.cakto.com.br/ye4gh7x_1542218" data-pos="escada">QUERO O CLAUDE TRABALHANDO POR MIM<small>R$ 27 · acesso imediato</small></a>
+    <p class="ladder-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg><span><b>Sem letra miúda:</b> os Dias 1 a 4 funcionam no plano grátis do Claude. O Dia 5 tem partes grátis e partes do plano pago. Os Dias 6 e 7 (delegar pastas e tarefas agendadas) exigem o <b>Claude Pro</b>, que é assinado à parte, direto com a Anthropic. O próprio guia recomenda: não pague nada antes de terminar os Dias 1 a 4.</span></p>
+    <div class="cta-row on-dark">
+      <a class="cta buy pulse" href="https://pay.cakto.com.br/ye4gh7x_1542218" data-pos="escada">QUERO O CLAUDE TRABALHANDO POR MIM<small>R$ 27 · acesso imediato</small></a>
       <div class="trust"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>Garantia incondicional de 7 dias</span></div>
     </div>
   </div>
 </section>
 
-<section id="por-dentro">
+<section class="inside" id="por-dentro">
   <div class="wrap">
-    <div class="narrow center" style="margin:0 auto">
-      <span class="eyebrow">Por dentro do guia</span>
+    <div class="sec-head center" style="text-align:center">
+      <span class="eyebrow">Veja por dentro</span>
       <h2>Páginas reais do que você recebe.</h2>
-      <p class="lead">Tudo explicado tela por tela, com o passo a passo ilustrado. Você nunca precisa de um vídeo para saber onde clicar.</p>
+      <p class="lead">Tudo explicado tela por tela, com o passo a passo ilustrado. Toque numa página para ampliar.</p>
     </div>
-    <div class="gallery" role="list">
-      <figure role="listitem"><img src="assets/pag-plano-7-dias.webp" width="560" height="777" loading="lazy" decoding="async" alt="Página do guia: seu plano de 7 dias num relance, com tempo e plano de cada dia"><figcaption>O plano de 7 dias, com o tempo de cada um e o selo Grátis ou Pro</figcaption></figure>
-      <figure role="listitem"><img src="assets/pag-dia1-formula.webp" width="560" height="777" loading="lazy" decoding="async" alt="Página do guia: a fórmula em quatro partes, papel, contexto, tarefa e formato"><figcaption>Dia 1: a fórmula em quatro partes para pedir qualquer coisa</figcaption></figure>
-      <figure role="listitem"><img src="assets/pag-dia4-arquivo-pronto.webp" width="560" height="777" loading="lazy" decoding="async" alt="Página do guia: receba seu primeiro arquivo de verdade, passo a passo"><figcaption>Dia 4: seu primeiro arquivo Word pronto, em 4 passos</figcaption></figure>
-      <figure role="listitem"><img src="assets/pag-dia7-tarefas-agendadas.webp" width="560" height="777" loading="lazy" decoding="async" alt="Página do guia: tarefas agendadas, o Claude trabalhando no horário que você escolher"><figcaption>Dia 7: tarefas agendadas, com exemplos prontos</figcaption></figure>
-      <figure role="listitem"><img src="assets/pag-biblioteca-60-prompts.webp" width="560" height="777" loading="lazy" decoding="async" alt="Página do guia: sua coleção de 60 prompts organizados por dia e por categoria"><figcaption>A coleção de 60 pedidos prontos, por dia e por categoria</figcaption></figure>
-      <figure role="listitem"><img src="assets/pag-guia-rapido.webp" width="560" height="777" loading="lazy" decoding="async" alt="Página do guia: seu guia rápido em uma página para imprimir"><figcaption>O guia rápido de uma página, para imprimir e deixar do lado</figcaption></figure>
+    <div class="carousel">
+      <div class="track" id="track">
+        <button class="slide" type="button" data-full="assets/v2-pag-plano-7-dias.webp"><span class="ph"><img src="assets/v2-pag-plano-7-dias.webp" width="620" height="873" loading="lazy" decoding="async" alt="Página do guia: seu plano de 7 dias num relance, com tempo e plano de cada dia"><span class="zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M11 8v6M8 11h6"/></svg>Ampliar</span></span><span class="cap"><b>Começo</b>O plano de 7 dias, com o tempo de cada um e o selo Grátis ou Pro</span></button>
+        <button class="slide" type="button" data-full="assets/v2-pag-dia1-formula.webp"><span class="ph"><img src="assets/v2-pag-dia1-formula.webp" width="620" height="875" loading="lazy" decoding="async" alt="Página do guia: a fórmula em quatro partes, papel, contexto, tarefa e formato"><span class="zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M11 8v6M8 11h6"/></svg>Ampliar</span></span><span class="cap"><b>Dia 1</b>A fórmula em quatro partes para pedir qualquer coisa</span></button>
+        <button class="slide" type="button" data-full="assets/v2-pag-dia1-antes-depois.webp"><span class="ph"><img src="assets/v2-pag-dia1-antes-depois.webp" width="620" height="878" loading="lazy" decoding="async" alt="Página do guia: antes e depois, pedido vago e pedido preciso"><span class="zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M11 8v6M8 11h6"/></svg>Ampliar</span></span><span class="cap"><b>Dia 1</b>Antes e depois: o pedido vago e o pedido preciso, lado a lado</span></button>
+        <button class="slide" type="button" data-full="assets/v2-pag-dia2-apolice.webp"><span class="ph"><img src="assets/v2-pag-dia2-apolice.webp" width="620" height="878" loading="lazy" decoding="async" alt="Página do guia: uma apólice de 38 páginas entendida em 5 minutos"><span class="zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M11 8v6M8 11h6"/></svg>Ampliar</span></span><span class="cap"><b>Dia 2</b>Exemplo prático: um documento longo entendido em minutos</span></button>
+        <button class="slide" type="button" data-full="assets/v2-pag-dia4-arquivo-pronto.webp"><span class="ph"><img src="assets/v2-pag-dia4-arquivo-pronto.webp" width="620" height="888" loading="lazy" decoding="async" alt="Página do guia: receba seu primeiro arquivo de verdade, passo a passo"><span class="zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M11 8v6M8 11h6"/></svg>Ampliar</span></span><span class="cap"><b>Dia 4</b>Seu primeiro arquivo Word pronto, em 4 passos</span></button>
+        <button class="slide" type="button" data-full="assets/v2-pag-dia6-o-que-delegar.webp"><span class="ph"><img src="assets/v2-pag-dia6-o-que-delegar.webp" width="620" height="877" loading="lazy" decoding="async" alt="Página do guia: ótimas tarefas para delegar e as que ficam com você"><span class="zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M11 8v6M8 11h6"/></svg>Ampliar</span></span><span class="cap"><b>Dia 6</b>O que delegar, e o que deve continuar com você</span></button>
+        <button class="slide" type="button" data-full="assets/v2-pag-dia7-tarefas-agendadas.webp"><span class="ph"><img src="assets/v2-pag-dia7-tarefas-agendadas.webp" width="620" height="890" loading="lazy" decoding="async" alt="Página do guia: tarefas agendadas, o Claude trabalhando no horário que você escolher"><span class="zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M11 8v6M8 11h6"/></svg>Ampliar</span></span><span class="cap"><b>Dia 7</b>Tarefas agendadas, com exemplos prontos</span></button>
+        <button class="slide" type="button" data-full="assets/v2-pag-biblioteca-60-prompts.webp"><span class="ph"><img src="assets/v2-pag-biblioteca-60-prompts.webp" width="620" height="886" loading="lazy" decoding="async" alt="Página do guia: sua coleção de 60 prompts organizados por dia e por categoria"><span class="zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M11 8v6M8 11h6"/></svg>Ampliar</span></span><span class="cap"><b>Biblioteca</b>60 pedidos prontos, por dia e por categoria</span></button>
+        <button class="slide" type="button" data-full="assets/v2-pag-guia-rapido.webp"><span class="ph"><img src="assets/v2-pag-guia-rapido.webp" width="620" height="873" loading="lazy" decoding="async" alt="Página do guia: seu guia rápido em uma página para imprimir"><span class="zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M11 8v6M8 11h6"/></svg>Ampliar</span></span><span class="cap"><b>Sempre à mão</b>O guia rápido de uma página, para imprimir</span></button>
+      </div>
+      <div class="car-nav">
+        <button class="car-btn" type="button" id="prev" aria-label="Página anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+        <div class="dots" id="dots" aria-hidden="true"></div>
+        <button class="car-btn" type="button" id="next" aria-label="Próxima página"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+      </div>
     </div>
-    <p class="swipe-hint"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>Arraste para o lado para ver mais páginas</p>
-    <div class="narrow" style="margin:0 auto">
+    <div class="narrow mx">
       <ul class="inside-list">
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><b>7 dias com tarefa prática</b> e lista de verificação no fim de cada um</span></li>
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><b>60 pedidos prontos</b>: 27 ao longo dos dias e mais 33 por tipo de tarefa (escrita, documentos, pesquisa, números, trabalho e dia a dia)</span></li>
@@ -421,94 +621,113 @@ footer .links{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:14px}
   </div>
 </section>
 
-<section class="compare" id="antes-depois">
+<dialog class="lb" id="lb"><button class="x" type="button" aria-label="Fechar">×</button><img id="lbimg" src="" alt=""><p id="lbcap"></p></dialog>
+
+<section class="devices" id="formatos">
+  <div class="wrap">
+    <div class="sec-head center" style="text-align:center">
+      <span class="eyebrow">Onde você quiser</span>
+      <h2>Leia no computador, no tablet ou no celular.</h2>
+      <p class="lead">PDF de alta qualidade na área de membros. Abra do lado do Claude e siga o passo a passo.</p>
+    </div>
+    <img class="dev-img reveal" src="assets/v2-dispositivos.webp" width="1100" height="714" loading="lazy" decoding="async" alt="Páginas do guia abertas num notebook e um celular com o fundo de tela da fórmula">
+    <div class="dev-feats">
+      <div class="dev-feat"><span class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 15h6M9 11h3"/></svg></span><div><b>PDF de 86 páginas</b><span>Ilustrado, com as telas do Claude</span></div></div>
+      <div class="dev-feat"><span class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></span><div><b>Fundos de tela</b><span>A fórmula sempre à vista, no celular e no PC</span></div></div>
+      <div class="dev-feat"><span class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg></span><div><b>Para imprimir</b><span>Guia rápido de 1 página e planner</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="antes-depois">
   <div class="wrap narrow">
     <span class="eyebrow">Antes e depois</span>
     <h2>O mesmo Claude. Outro jeito de usar.</h2>
     <div class="ctable" role="table" aria-label="Comparação entre conversar e delegar">
       <div class="crow head" role="row"><div role="columnheader">Antes (conversando)</div><div role="columnheader">Depois (delegando)</div></div>
-      <div class="crow" role="row"><div role="cell">Pedido vago, resposta genérica</div><div role="cell">Papel + contexto + tarefa + formato: certo na primeira vez</div></div>
-      <div class="crow" role="row"><div role="cell">Explica o documento com suas palavras</div><div role="cell">Entrega o PDF e recebe o resumo e as decisões</div></div>
-      <div class="crow" role="row"><div role="cell">Se apresenta de novo a cada conversa</div><div role="cell">Um Projeto que já sabe quem você é</div></div>
-      <div class="crow" role="row"><div role="cell">Copia o texto e monta o arquivo à mão</div><div role="cell">Baixa o Word, o Excel ou o PowerPoint pronto</div></div>
-      <div class="crow" role="row"><div role="cell">Um arquivo de cada vez</div><div role="cell">Uma pasta inteira organizada e resumida</div></div>
-      <div class="crow" role="row"><div role="cell">Precisa lembrar de pedir</div><div role="cell">Tarefa agendada que roda no horário certo</div></div>
+      <div class="crow" role="row"><div role="cell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>Pedido vago, resposta genérica</div><div role="cell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Papel + contexto + tarefa + formato: certo na primeira vez</div></div>
+      <div class="crow" role="row"><div role="cell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>Explica o documento com suas palavras</div><div role="cell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Entrega o PDF e recebe o resumo e as decisões</div></div>
+      <div class="crow" role="row"><div role="cell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>Se apresenta de novo a cada conversa</div><div role="cell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Um Projeto que já sabe quem você é</div></div>
+      <div class="crow" role="row"><div role="cell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>Copia o texto e monta o arquivo à mão</div><div role="cell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Baixa o Word, o Excel ou o PowerPoint pronto</div></div>
+      <div class="crow" role="row"><div role="cell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>Um arquivo de cada vez</div><div role="cell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Uma pasta inteira organizada e resumida</div></div>
+      <div class="crow" role="row"><div role="cell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>Precisa lembrar de pedir</div><div role="cell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Tarefa agendada que roda no horário certo</div></div>
     </div>
   </div>
 </section>
 
-<section id="para-quem">
+<section id="para-quem" style="padding-top:0">
   <div class="wrap">
-    <div class="narrow">
+    <div class="sec-head">
       <span class="eyebrow">Para quem é</span>
       <h2>Feito para quem usa o computador para trabalhar, não para programar.</h2>
     </div>
     <div class="who-grid">
-      <div class="who yes">
+      <div class="who yes reveal">
         <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg>É para quem…</h3>
         <ul>
-          <li>Trabalha com documentos, e-mails, planilhas ou apresentações, como profissional, autônomo, estudante ou dono de pequeno negócio.</li>
-          <li>Já testou o Claude e achou as respostas genéricas.</li>
-          <li>Nunca programou e não quer começar agora.</li>
-          <li>Prefere um passo a passo curto, em ordem, a horas de vídeo.</li>
-          <li>Quer testar tudo no plano grátis antes de decidir se assina.</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Trabalha com documentos, e-mails, planilhas ou apresentações, como profissional, autônomo, estudante ou dono de pequeno negócio.</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Já testou o Claude e achou as respostas genéricas.</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Nunca programou e não quer começar agora.</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Prefere um passo a passo curto, em ordem, a horas de vídeo.</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Quer testar tudo no plano grátis antes de decidir se assina.</li>
         </ul>
       </div>
-      <div class="who no">
+      <div class="who no reveal">
         <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6M9 9l6 6"/></svg>Não é para quem…</h3>
         <ul>
-          <li>Procura fórmula de renda rápida ou dinheiro fácil com IA.</li>
-          <li>Já usa o Claude Code ou a API como programador.</li>
-          <li>Quer um curso em vídeo (este é um guia em PDF ilustrado).</li>
-          <li>Não pode separar cerca de 30 minutos por dia durante uma semana.</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>Procura fórmula de renda rápida ou dinheiro fácil com IA.</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>Já usa o Claude Code ou a API como programador.</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>Quer um curso em vídeo (este é um guia em PDF ilustrado).</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>Não pode separar cerca de 30 minutos por dia durante uma semana.</li>
         </ul>
       </div>
     </div>
   </div>
 </section>
 
-<section class="compare" id="bonus">
+<section class="bonus-sec" id="bonus">
   <div class="wrap">
-    <div class="narrow">
-      <span class="eyebrow">Junto com o guia</span>
+    <div class="sec-head center" style="text-align:center">
+      <span class="eyebrow on-dark">Junto com o guia</span>
       <h2>5 bônus para você não parar no meio.</h2>
+      <p class="lead">Materiais de apoio em PDF e imagem, liberados na mesma área de membros.</p>
     </div>
     <div class="bonus-grid">
-      <div class="bonus reveal"><div class="bi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></div><div><span class="bn">Bônus 1</span><h3>Cartão da Fórmula</h3><p>A fórmula do Dia 1 em uma página, em PDF e como fundo de tela, para ter à mão na hora de pedir.</p><div class="val">Valor: <s>R$ 17</s></div></div></div>
-      <div class="bonus reveal"><div class="bi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/><path d="m9 16 2 2 4-4"/></svg></div><div><span class="bn">Bônus 2</span><h3>Planner dos 7 Dias</h3><p>A tarefa de cada dia num checklist para marcar, e ir até o fim da escada.</p><div class="val">Valor: <s>R$ 17</s></div></div></div>
-      <div class="bonus reveal"><div class="bi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg></div><div><span class="bn">Bônus 3</span><h3>10 Bases de Projeto prontas</h3><p>Instruções para copiar e colar e criar seu assistente de e-mails, revisor de textos, ajudante de planilhas e mais.</p><div class="val">Valor: <s>R$ 27</s></div></div></div>
-      <div class="bonus reveal"><div class="bi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18"/><path d="M5 8h4M15 8h4"/><path d="M3 14l2-6 2 6a2.8 2.8 0 0 1-4 0zM17 14l2-6 2 6a2.8 2.8 0 0 1-4 0z"/></svg></div><div><span class="bn">Bônus 4</span><h3>Grátis ou Pro? Guia de 1 página</h3><p>O que dá para fazer no Claude sem pagar nada, quando vale assinar e o que cada dia do guia exige.</p><div class="val">Valor: <s>R$ 9</s></div></div></div>
-      <div class="bonus reveal"><div class="bi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg></div><div><span class="bn">Bônus 5</span><h3>Atualizações por 6 meses</h3><p>Se uma tela do Claude mudar, você recebe a versão corrigida do guia sem pagar de novo.</p><div class="val">Valor: <s>R$ 27</s></div></div></div>
+      <article class="bonus reveal"><div class="bimg"><span class="bn">Bônus 1</span><img src="assets/v2-bonus1.webp" width="640" height="533" loading="lazy" decoding="async" alt="Cartão da Fórmula em PDF e o fundo de tela no celular"></div><div class="bbody"><h3>Cartão da Fórmula</h3><p>A fórmula do Dia 1 em uma página, em PDF e como fundo de tela (celular e computador, claro e escuro), para ter à mão na hora de pedir.</p><div class="val"><span>Valor: <s>R$ 17</s></span><b>Incluso</b></div></div></article>
+      <article class="bonus reveal"><div class="bimg"><span class="bn">Bônus 2</span><img src="assets/v2-bonus2.webp" width="640" height="559" loading="lazy" decoding="async" alt="Páginas do Planner dos 7 Dias"></div><div class="bbody"><h3>Planner dos 7 Dias</h3><p>A tarefa de cada dia num checklist para imprimir ou preencher no PDF, e ir até o fim da escada.</p><div class="val"><span>Valor: <s>R$ 17</s></span><b>Incluso</b></div></div></article>
+      <article class="bonus reveal"><div class="bimg"><span class="bn">Bônus 3</span><img src="assets/v2-bonus3.webp" width="640" height="529" loading="lazy" decoding="async" alt="Páginas das 10 Bases de Projeto prontas para colar"></div><div class="bbody"><h3>10 Bases de Projeto prontas</h3><p>Instruções para copiar e colar e criar seu assistente de e-mails, revisor de textos, ajudante de planilhas e mais.</p><div class="val"><span>Valor: <s>R$ 27</s></span><b>Incluso</b></div></div></article>
+      <article class="bonus reveal"><div class="bimg"><span class="bn">Bônus 4</span><img src="assets/v2-bonus4.webp" width="640" height="745" loading="lazy" decoding="async" alt="Guia de 1 página Grátis ou Pro"></div><div class="bbody"><h3>Grátis ou Pro? Guia de 1 página</h3><p>O que dá para fazer no Claude sem pagar nada, quando vale assinar e o que cada dia do guia exige.</p><div class="val"><span>Valor: <s>R$ 9</s></span><b>Incluso</b></div></div></article>
+      <article class="bonus reveal"><div class="bimg"><span class="bn">Bônus 5</span><img src="assets/v2-bonus5.webp" width="640" height="517" loading="lazy" decoding="async" alt="Capa do guia com ícone de atualização"></div><div class="bbody"><h3>Atualizações por 6 meses</h3><p>Se uma tela do Claude mudar, a versão corrigida do guia aparece na sua área de membros sem pagar de novo.</p><div class="val"><span>Valor: <s>R$ 27</s></span><b>Incluso</b></div></div></article>
     </div>
   </div>
 </section>
 
 <section class="offer" id="oferta">
   <div class="wrap">
-    <div class="narrow center" style="margin:0 auto">
+    <div class="sec-head center" style="text-align:center">
       <span class="eyebrow">Tudo o que você recebe</span>
       <h2>O passo a passo completo, por menos de R$ 4 por dia de conteúdo.</h2>
     </div>
     <div class="offer-card">
-      <div class="offer-head">
-        <img src="assets/capa-vertical.webp" width="560" height="835" loading="lazy" decoding="async" alt="Capa do guia">
-        <div><b>Claude Trabalhando por Você</b><span>A Escada da Delegação em 7 dias · PDF de 86 páginas · área de membros</span></div>
-      </div>
+      <div class="offer-ribbon">Oferta de lançamento · <b>Edição dez/2026</b></div>
+      <div class="offer-visual"><img src="assets/v2-oferta-palco.webp" width="1100" height="613" loading="lazy" decoding="async" alt="O guia e os bônus reunidos num pedestal"></div>
       <ul class="stack">
-        <li><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Guia completo (86 páginas, 60 pedidos prontos)</span><span class="v">R$ 47</span></li>
-        <li><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Bônus 1: Cartão da Fórmula</span><span class="v">R$ 17</span></li>
-        <li><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Bônus 2: Planner dos 7 Dias</span><span class="v">R$ 17</span></li>
-        <li><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Bônus 3: 10 Bases de Projeto prontas</span><span class="v">R$ 27</span></li>
-        <li><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Bônus 4: Grátis ou Pro?</span><span class="v">R$ 9</span></li>
-        <li><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Bônus 5: Atualizações por 6 meses</span><span class="v">R$ 27</span></li>
+        <li><span><span class="sx"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Guia completo (86 páginas, 60 pedidos prontos)</span><span class="v">R$ 47</span></li>
+        <li><span><span class="sx"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Bônus 1: Cartão da Fórmula</span><span class="v">R$ 17</span></li>
+        <li><span><span class="sx"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Bônus 2: Planner dos 7 Dias</span><span class="v">R$ 17</span></li>
+        <li><span><span class="sx"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Bônus 3: 10 Bases de Projeto prontas</span><span class="v">R$ 27</span></li>
+        <li><span><span class="sx"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Bônus 4: Grátis ou Pro?</span><span class="v">R$ 9</span></li>
+        <li><span><span class="sx"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Bônus 5: Atualizações por 6 meses</span><span class="v">R$ 27</span></li>
       </ul>
       <div class="price-box">
         <div class="from">Valor somado: <s>R$ 144</s></div>
         <div class="now">Hoje, tudo isso por</div>
         <div class="price"><sup>R$</sup>27</div>
         <div class="once">Pagamento único · sem mensalidade</div>
-        <a class="cta buy" href="https://pay.cakto.com.br/ye4gh7x_1542218" data-pos="oferta">QUERO O CLAUDE TRABALHANDO POR MIM<small>Acesso imediato na área de membros</small></a>
-        <div class="trust">
+        <a class="cta buy pulse" href="https://pay.cakto.com.br/ye4gh7x_1542218" data-pos="oferta">QUERO O CLAUDE TRABALHANDO POR MIM<small>Acesso imediato na área de membros</small></a>
+        <div class="pay" aria-label="Formas de pagamento e segurança">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>Pix na hora</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>Cartão de crédito</span>
           <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>Compra segura pela Cakto</span>
           <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>7 dias de garantia</span>
         </div>
@@ -521,21 +740,33 @@ footer .links{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:14px}
 <section class="guarantee" id="garantia">
   <div class="wrap narrow">
     <div class="g-card">
-      <svg class="seal" viewBox="0 0 200 200" role="img" aria-label="Selo de garantia incondicional de 7 dias">
-        <defs><path id="circ" d="M100,100 m-82,0 a82,82 0 1,1 164,0 a82,82 0 1,1 -164,0"/></defs>
-        <circle cx="100" cy="100" r="97" fill="#B4512C"/>
-        <circle cx="100" cy="100" r="97" fill="none" stroke="#8E3D1F" stroke-width="2"/>
-        <text font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="12.5" font-weight="800" fill="#FBF6F0" dy="4.3"><textPath href="#circ" textLength="508" lengthAdjust="spacing">GARANTIA INCONDICIONAL • SEM PERGUNTAS • 100% DE VOLTA •</textPath></text>
-        <circle cx="100" cy="100" r="68" fill="#FBF6F0"/>
-        <circle cx="100" cy="100" r="61" fill="none" stroke="#B4512C" stroke-width="1.6" stroke-dasharray="3 4"/>
-        <text x="100" y="112" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="58" font-weight="800" fill="#1E1915">7</text>
-        <text x="100" y="135" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="15" font-weight="800" letter-spacing="2" fill="#B4512C">DIAS</text>
+      <svg class="seal" viewBox="0 0 200 236" role="img" aria-label="Selo de garantia incondicional de 7 dias">
+        <defs>
+          <path id="circ" d="M100,100 m-70,0 a70,70 0 1,1 140,0 a70,70 0 1,1 -140,0"/>
+          <linearGradient id="gs" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#D2744C"/><stop offset="1" stop-color="#8E3D1F"/></linearGradient>
+          <linearGradient id="gr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2E2520"/><stop offset="1" stop-color="#18120F"/></linearGradient>
+        </defs>
+        <path d="M58 150 40 228l24-14 14 22 18-78z" fill="url(#gr)"/>
+        <path d="M142 150l18 78-24-14-14 22-18-78z" fill="url(#gr)"/>
+        <polygon fill="url(#gs)" points="196.0,100.0 187.7,106.9 194.8,115.0 185.6,120.5 191.3,129.7 181.3,133.7 185.5,143.6 175.0,146.0 177.7,156.4 166.9,157.2 167.9,167.9 157.2,166.9 156.4,177.7 146.0,175.0 143.6,185.5 133.7,181.3 129.7,191.3 120.5,185.6 115.0,194.8 106.9,187.7 100.0,196.0 93.1,187.7 85.0,194.8 79.5,185.6 70.3,191.3 66.3,181.3 56.4,185.5 54.0,175.0 43.6,177.7 42.8,166.9 32.1,167.9 33.1,157.2 22.3,156.4 25.0,146.0 14.5,143.6 18.7,133.7 8.7,129.7 14.4,120.5 5.2,115.0 12.3,106.9 4.0,100.0 12.3,93.1 5.2,85.0 14.4,79.5 8.7,70.3 18.7,66.3 14.5,56.4 25.0,54.0 22.3,43.6 33.1,42.8 32.1,32.1 42.8,33.1 43.6,22.3 54.0,25.0 56.4,14.5 66.3,18.7 70.3,8.7 79.5,14.4 85.0,5.2 93.1,12.3 100.0,4.0 106.9,12.3 115.0,5.2 120.5,14.4 129.7,8.7 133.7,18.7 143.6,14.5 146.0,25.0 156.4,22.3 157.2,33.1 167.9,32.1 166.9,42.8 177.7,43.6 175.0,54.0 185.5,56.4 181.3,66.3 191.3,70.3 185.6,79.5 194.8,85.0 187.7,93.1"/>
+        <circle cx="100" cy="100" r="80" fill="none" stroke="#FBF6F0" stroke-width="1.5" stroke-opacity=".6"/>
+        <text font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#FBF6F0" letter-spacing="1"><textPath href="#circ" startOffset="0">GARANTIA INCONDICIONAL • 100% DO SEU DINHEIRO •</textPath></text>
+        <circle cx="100" cy="100" r="56" fill="#FBF6F0"/>
+        <circle cx="100" cy="100" r="50" fill="none" stroke="#B4512C" stroke-width="1.4" stroke-dasharray="3 4"/>
+        <text x="100" y="112" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="56" font-weight="800" fill="#1E1915">7</text>
+        <text x="100" y="133" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="13" font-weight="800" letter-spacing="2.5" fill="#B4512C">DIAS</text>
+        <path d="M80 72l4 -6 4 6M112 72l4-6 4 6" fill="none" stroke="#B4512C" stroke-width="0"/>
       </svg>
       <div>
         <span class="eyebrow">Risco zero</span>
         <h2>Garantia incondicional de 7 dias.</h2>
         <p>Entre, leia e faça o Dia 1. Pegue um pedido que você já fez ao Claude, refaça com a fórmula e compare as respostas.</p>
-        <p>Se por qualquer motivo você não quiser ficar com o guia, peça o reembolso em até 7 dias e recebe 100% do valor de volta. Sem pergunta, sem burocracia.</p>
+        <p>Se por qualquer motivo você não quiser ficar com o guia, peça o reembolso em até 7 dias e receba 100% do valor de volta. Sem pergunta, sem burocracia.</p>
+        <div class="g-steps">
+          <div><b>1</b>Compre e acesse</div>
+          <div><b>2</b>Faça o Dia 1</div>
+          <div><b>3</b>Fique ou peça o reembolso</div>
+        </div>
       </div>
     </div>
   </div>
@@ -548,6 +779,7 @@ footer .links{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:14px}
     <div class="faq-list">
       <details><summary>Preciso saber programar?</summary><div class="ans"><p>Não. Tudo no guia é feito conversando com o Claude em português simples. Você só precisa saber copiar e colar, e até isso o guia mostra no computador e no celular.</p></div></details>
       <details><summary>Funciona no plano grátis do Claude?</summary><div class="ans"><p>Os Dias 1 a 4 funcionam no plano grátis (que tem limite de uso a cada 5 horas e por semana). O Dia 5 tem partes grátis, como conectar Drive, Gmail e agenda, e partes do plano pago.</p><p><b>Os Dias 6 e 7 exigem o Claude Pro</b>, incluindo as tarefas agendadas do Dia 7. O Pro é uma assinatura à parte, feita direto com a Anthropic, e não está incluída no guia. A recomendação do próprio guia é terminar os Dias 1 a 4 antes de pagar qualquer coisa. O bônus “Grátis ou Pro?” ajuda a decidir.</p></div></details>
+      <details><summary>Tem coisa de graça no YouTube. Por que pagar?</summary><div class="ans"><p>Tem, e muita coisa boa. O que o guia dá é ordem e ritmo: um degrau por dia, cerca de 30 minutos, uma tarefa prática no fim de cada dia e 60 pedidos prontos para copiar. Em vez de juntar pedaços de vídeos, você segue um caminho só, do primeiro pedido ao Claude entregando arquivos.</p></div></details>
       <details><summary>Como eu recebo o guia?</summary><div class="ans"><p>Assim que o pagamento é aprovado, você recebe por e-mail o acesso à área de membros, onde estão o PDF e os bônus. No Pix a aprovação costuma ser na hora; no cartão, em poucos minutos.</p></div></details>
       <details><summary>É pagamento único?</summary><div class="ans"><p>Sim. Você paga R$ 27 uma vez, sem mensalidade e sem cobrança recorrente.</p></div></details>
       <details><summary>Funciona no celular?</summary><div class="ans"><p>Dá para ler tudo e fazer boa parte dos dias pelo app do Claude no celular. Os dias com arquivos e pastas (4 a 7) são mais confortáveis no computador.</p></div></details>
@@ -564,8 +796,9 @@ footer .links{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:14px}
   <div class="wrap narrow">
     <h2>Dá para continuar pedindo texto e ajeitando tudo à mão.<br><span style="color:#FFB48A">Ou subir 7 degraus e receber trabalho pronto.</span></h2>
     <p class="lead">Cerca de 30 minutos hoje. O Dia 1 já muda o jeito de usar o Claude.</p>
-    <div class="cta-row">
-      <a class="cta buy" href="https://pay.cakto.com.br/ye4gh7x_1542218" data-pos="final">QUERO O CLAUDE TRABALHANDO POR MIM<small>R$ 27 · pagamento único</small></a>
+    <img class="final-img" src="assets/v2-bundle-720.webp" width="720" height="515" loading="lazy" decoding="async" alt="O guia e os bônus">
+    <div class="cta-row on-dark">
+      <a class="cta buy pulse" href="https://pay.cakto.com.br/ye4gh7x_1542218" data-pos="final">QUERO O CLAUDE TRABALHANDO POR MIM<small>R$ 27 · pagamento único</small></a>
       <div class="trust">
         <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>Acesso imediato</span>
         <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>Garantia de 7 dias</span>
@@ -580,7 +813,7 @@ footer .links{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:14px}
 <footer>
   <div class="wrap">
     <p><b style="color:#F0DCCB">Claude Trabalhando por Você: a Escada da Delegação em 7 dias</b> · Edição dezembro/2026</p>
-    <p>Material independente, sem vínculo com a Anthropic. Claude é marca da Anthropic.</p>
+    <p class="indep">Material independente, sem vínculo com a Anthropic. Claude é marca da Anthropic.</p>
     <p>Os resultados dependem da aplicação de cada pessoa. Este guia ensina a usar uma ferramenta; não promete ganhos financeiros. Alguns recursos ensinados exigem o plano pago do Claude, contratado à parte.</p>
     <p>Pagamento processado pela Cakto. Reembolso em até 7 dias, conforme o art. 49 do Código de Defesa do Consumidor.</p>
     <div class="links">
@@ -593,7 +826,7 @@ footer .links{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:14px}
 
 <div class="sticky" id="sticky" aria-hidden="true">
   <div class="sp"><s>R$ 144</s><b>R$ 27</b></div>
-  <a class="cta buy" href="https://pay.cakto.com.br/ye4gh7x_1542218" data-pos="sticky" tabindex="-1">QUERO MEU ACESSO</a>
+  <a class="cta buy" href="https://pay.cakto.com.br/ye4gh7x_1542218" data-pos="sticky" tabindex="-1">QUERO MEU ACESSO <span class="arr">→</span></a>
 </div>
 
 <script>
@@ -668,6 +901,38 @@ footer .links{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:14px}
     document.querySelectorAll('.reveal').forEach(function(el){ ro.observe(el); });
   } else {
     document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+  }
+
+  // 4) Carrossel "veja por dentro": setas, bolinhas e ampliar
+  var track = document.getElementById('track');
+  var slides = track ? track.querySelectorAll('.slide') : [];
+  var dots = document.getElementById('dots');
+  if (track && slides.length) {
+    slides.forEach(function(s, i){
+      var d = document.createElement('button'); d.type = 'button'; d.tabIndex = -1;
+      d.addEventListener('click', function(){ go(i); });
+      dots.appendChild(d);
+    });
+    function step(){ return slides[0].getBoundingClientRect().width + 16; }
+    function current(){ return Math.round(track.scrollLeft / step()); }
+    function go(i){ i = Math.max(0, Math.min(slides.length - 1, i)); track.scrollTo({left: i * step(), behavior: 'smooth'}); }
+    function mark(){ var c = current(); Array.prototype.forEach.call(dots.children, function(d, i){ d.classList.toggle('on', i === c); }); }
+    document.getElementById('prev').addEventListener('click', function(){ go(current() - 1); });
+    document.getElementById('next').addEventListener('click', function(){ go(current() + 1); });
+    track.addEventListener('scroll', function(){ window.requestAnimationFrame(mark); }, {passive:true});
+    mark();
+
+    var lb = document.getElementById('lb'), lbimg = document.getElementById('lbimg'), lbcap = document.getElementById('lbcap');
+    slides.forEach(function(s){
+      s.addEventListener('click', function(){
+        var img = s.querySelector('img');
+        lbimg.src = s.getAttribute('data-full'); lbimg.alt = img.alt;
+        lbcap.textContent = (s.querySelector('.cap') || {}).textContent || '';
+        if (lb.showModal) lb.showModal(); else window.open(lbimg.src, '_blank');
+      });
+    });
+    lb.querySelector('.x').addEventListener('click', function(){ lb.close(); });
+    lb.addEventListener('click', function(e){ if (e.target === lb) lb.close(); });
   }
 })();
 </script>
